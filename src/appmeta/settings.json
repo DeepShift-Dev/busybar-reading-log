@@ -1,0 +1,195 @@
+{
+  "format_version": 1,
+  "version": 6,
+  "fields": {
+    "reader1": {
+      "type": "group",
+      "label": "Reader 1",
+      "description": "The first reader on the display: their name and weekly goal.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: no reader here. With no names at all, the readers are Reader 1 and Reader 2. A reader's minutes and color stay with their name if the names move.",
+          "max_length": 12,
+          "default": ""
+        },
+        "goal": {
+          "type": "integer",
+          "label": "Weekly goal",
+          "description": "Reading minutes a week for this reader.",
+          "default": 100,
+          "min": 10,
+          "max": 1000,
+          "step": 10
+        }
+      }
+    },
+    "reader2": {
+      "type": "group",
+      "label": "Reader 2",
+      "description": "The second reader on the display: their name and weekly goal.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: no reader here. With no names at all, the readers are Reader 1 and Reader 2. A reader's minutes and color stay with their name if the names move.",
+          "max_length": 12,
+          "default": ""
+        },
+        "goal": {
+          "type": "integer",
+          "label": "Weekly goal",
+          "description": "Reading minutes a week for this reader.",
+          "default": 100,
+          "min": 10,
+          "max": 1000,
+          "step": 10
+        }
+      }
+    },
+    "reader3": {
+      "type": "group",
+      "label": "Reader 3",
+      "description": "The third reader on the display: their name and weekly goal.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: no reader here. With no names at all, the readers are Reader 1 and Reader 2. A reader's minutes and color stay with their name if the names move.",
+          "max_length": 12,
+          "default": ""
+        },
+        "goal": {
+          "type": "integer",
+          "label": "Weekly goal",
+          "description": "Reading minutes a week for this reader.",
+          "default": 100,
+          "min": 10,
+          "max": 1000,
+          "step": 10
+        }
+      }
+    },
+    "reader4": {
+      "type": "group",
+      "label": "Reader 4",
+      "description": "The fourth reader on the display: their name and weekly goal.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: no reader here. With no names at all, the readers are Reader 1 and Reader 2. A reader's minutes and color stay with their name if the names move.",
+          "max_length": 12,
+          "default": ""
+        },
+        "goal": {
+          "type": "integer",
+          "label": "Weekly goal",
+          "description": "Reading minutes a week for this reader.",
+          "default": 100,
+          "min": 10,
+          "max": 1000,
+          "step": 10
+        }
+      }
+    },
+    "weekstart": {
+      "type": "enum",
+      "label": "Week starts on",
+      "description": "The first day of the reading week, as on the school's reading log.",
+      "default": "mon",
+      "options": [
+        {
+          "value": "sun",
+          "label": "Sunday"
+        },
+        {
+          "value": "mon",
+          "label": "Monday"
+        },
+        {
+          "value": "tue",
+          "label": "Tuesday"
+        },
+        {
+          "value": "wed",
+          "label": "Wednesday"
+        },
+        {
+          "value": "thu",
+          "label": "Thursday"
+        },
+        {
+          "value": "fri",
+          "label": "Friday"
+        },
+        {
+          "value": "sat",
+          "label": "Saturday"
+        }
+      ]
+    },
+    "longest": {
+      "type": "enum",
+      "label": "Auto stop",
+      "description": "A reading clock nobody stopped stops itself after this long, and only this much is counted.",
+      "default": "60",
+      "options": [
+        {
+          "value": "15",
+          "label": "15 min"
+        },
+        {
+          "value": "20",
+          "label": "20 min"
+        },
+        {
+          "value": "30",
+          "label": "30 min"
+        },
+        {
+          "value": "45",
+          "label": "45 min"
+        },
+        {
+          "value": "60",
+          "label": "60 min"
+        },
+        {
+          "value": "90",
+          "label": "90 min"
+        },
+        {
+          "value": "120",
+          "label": "2 hours"
+        },
+        {
+          "value": "180",
+          "label": "3 hours"
+        }
+      ]
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}

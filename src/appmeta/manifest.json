@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.reading",
+  "name": "Reading Log",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Each child's reading minutes, kept for the school's weekly log, with a stack of books that grows toward the goal.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 160
+}
