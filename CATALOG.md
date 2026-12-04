@@ -1,13 +1,14 @@
 *Reading minutes for each child, kept for the school's weekly reading log.*
 
-Reading Log keeps track of how long each child reads, day by day, so nobody has to remember on Friday. A child picks their name with the wheel and presses Start/Pause; the clock counts up while they read, and Start/Pause again puts the minutes into the day. A stack of books grows toward the week's goal, and meeting it sets off a big GOAL! with confetti. The back display shows the whole week as a table, ready to copy onto the school's reading log.
+Reading Log keeps track of how long each child reads, day by day, so nobody has to remember on Friday. A stack of books grows toward the week's goal, and the back display shows the week as a table, ready to copy onto the school's reading log.
 
 ## How it works
 
 - Turn the wheel to a child's page and press Start/Pause: an open book turns its pages and the clock counts up. Press Start/Pause again to stop it, and the minutes go into today.
 - Each child has a weekly goal in minutes. Their page shows a stack of books that grows toward it, a book for every fifth of the goal, landing one by one as a session ends.
-- When the goal is met, the stack gets its star, a big GOAL! bursts across the display with confetti, a fanfare plays and the status lights flash gold. Weeks in a row with the goal met are counted as a streak.
+- When the goal is met, the stack gets its star, a big GOAL! bursts across the display with confetti and a fanfare plays. Weeks in a row with the goal met are counted as a streak.
 - Finished a book? Press OK twice: the book claps shut and the week's count of books goes up.
+- **Status light**: green when a reading clock starts, violet when a finished book is counted, gold when the goal is met, amber when a forgotten clock stops itself at the Auto stop time (or when the app next opens).
 - Several children can read at the same time. The dots at the right edge show which page is open; a child whose clock is running gets a wider, green dot.
 
 ## The back display
@@ -19,7 +20,7 @@ Reading Log keeps track of how long each child reads, day by day, so nobody has 
 
 ## Fixing a day
 
-- Read somewhere else, or forgot to stop the clock? Hold OK on a child's page, turn to the day (or to the week's books), press OK, set the right number and press OK again. While you fix, the back display lights that day and says what each control does.
+- Read somewhere else, or forgot to stop the clock? Hold OK on a child's page, turn to the day (or to the week's books), press OK, set the right number and press OK again.
 
 ## Good to know
 
@@ -33,7 +34,7 @@ Reading Log keeps track of how long each child reads, day by day, so nobody has 
 - **Start/Pause**: start or stop the child's reading clock. On Last week, the next number.
 - **OK**: twice to count a finished book. On Last week, the next number. When fixing, choose and save.
 - **Hold OK**: fix a day's minutes or the week's books.
-- **Back**: closes a card or goes back one step (Last week goes back to the child's page). On a child's page it leaves the app; with a clock running, it first says who is still reading, and Back again leaves.
+- **Back**: closes a card or goes back one step. On a child's page it leaves the app; with a clock running, it first says who is still reading.
 
 ## Settings
 
@@ -41,7 +42,7 @@ Reading Log keeps track of how long each child reads, day by day, so nobody has 
 - **Week starts on**: the first day of the reading week, as on the school's log.
 - **Auto stop**: a reading clock nobody stopped stops itself after 15 minutes to 3 hours (60 minutes unless changed), and only that much is counted.
 - **Sounds**.
-- **Show tips**: Once or Always. The tips for each control show the first time the app opens, or every time.
+- **Show tips**: the tips once, or at every launch.
 
 Reading Log works offline, needs no account and sends nothing anywhere. The names and minutes stay on the BUSY Bar.
 
